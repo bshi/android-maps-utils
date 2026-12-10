@@ -11,16 +11,16 @@ be edited by hand.
 
 JVM tests run by `./gradlew koverXmlReportDebug`, covering `library`, `clustering`, `data`, `heatmaps`, `ui`.
 
-Measured at `466bfa5`, recorded 2026-10-09T21:49:19Z.
+Measured at `bb66d9a`, recorded 2026-12-10T22:27:33Z.
 
 | Module | Lines | Line % | | Branches | Branch % |
 | --- | ---: | ---: | --- | ---: | ---: |
-| `clustering` | 607/1,849 | 32.83% | `███████░░░░░░░░░░░░░` | 181/852 | 21.24% |
-| `data` | 1,964/2,950 | 66.58% | `█████████████░░░░░░░` | 1,014/2,461 | 41.20% |
-| `heatmaps` | 257/314 | 81.85% | `████████████████░░░░` | 134/162 | 82.72% |
-| `library` | 1,023/1,172 | 87.29% | `█████████████████░░░` | 311/374 | 83.16% |
-| `ui` | 122/151 | 80.79% | `████████████████░░░░` | 48/68 | 70.59% |
-| **TOTAL** | 3,973/6,436 | 61.73% | `████████████░░░░░░░░` | 1,688/3,917 | 43.09% |
+| `clustering` | 1,983/2,686 | 73.83% | `███████████████░░░░░` | 671/1,298 | 51.69% |
+| `data` | 2,188/3,036 | 72.07% | `██████████████░░░░░░` | 1,131/2,255 | 50.16% |
+| `heatmaps` | 284/310 | 91.61% | `██████████████████░░` | 139/162 | 85.80% |
+| `library` | 1,373/1,529 | 89.80% | `██████████████████░░` | 423/516 | 81.98% |
+| `ui` | 138/151 | 91.39% | `██████████████████░░` | 52/68 | 76.47% |
+| **TOTAL** | 5,966/7,712 | 77.36% | `███████████████░░░░░` | 2,416/4,299 | 56.20% |
 
 ## Trend (last 30 commits)
 
@@ -28,6 +28,7 @@ Total line coverage, newest first.
 
 | Date | Commit | PR | Line % | Change | Subject |
 | --- | --- | --- | ---: | ---: | --- |
+| 2026-12-10 | `bb66d9a` | n/a | 77.36% | +15.63 | feat: add support for OnInfoWindowCloseListener on MarkerManager and ClusterManager |
 | 2026-10-09 | `466bfa5` | n/a | 61.73% | 0.00 | build(deps): bump the github-actions-minor-and-patch group across 1 directory with 2 updates |
 | 2026-10-08 | `ab87997` | #1809 | 61.73% | +4.34 | fix(data): apply StyleMap styles and fix four KML and GeoJSON style bugs |
 | 2026-10-08 | `6d222ff` | #1812 | 57.39% | 0.00 | build(deps): bump the gradle-minor-and-patch group with 2 updates |
